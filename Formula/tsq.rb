@@ -5,20 +5,20 @@
 class Tsq < Formula
   desc "TaskSquad Daemon"
   homepage "https://tasksquad.ai"
-  version "0.3.32"
+  version "0.3.33"
 
   on_macos do
     on_intel do
-      url "https://github.com/xajik/tasksquad/releases/download/v0.3.32/tsq_Darwin_x86_64.tar.gz"
-      sha256 "f862400d5c4f499b08ddb740698d2729b1f48f97d08f0afb7e1f98901dc8fce9"
+      url "https://github.com/xajik/tasksquad/releases/download/v0.3.33/tsq_Darwin_x86_64.tar.gz"
+      sha256 "69d5a325c5597dddd89342a96f07ee549a14e6fead804530234fb9aa5e3b0859"
 
       def install
         bin.install "tsq"
       end
     end
     on_arm do
-      url "https://github.com/xajik/tasksquad/releases/download/v0.3.32/tsq_Darwin_arm64.tar.gz"
-      sha256 "915f55954afb364b885b4df2c11b2c647600393379468e12dec51a00b778691c"
+      url "https://github.com/xajik/tasksquad/releases/download/v0.3.33/tsq_Darwin_arm64.tar.gz"
+      sha256 "2544a427b1440e994ac74d32cdd2cb649a9fe90fe4235ff68bb55ec30a297269"
 
       def install
         bin.install "tsq"
@@ -29,8 +29,8 @@ class Tsq < Formula
   on_linux do
     on_intel do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/xajik/tasksquad/releases/download/v0.3.32/tsq_Linux_x86_64.tar.gz"
-        sha256 "3b779646beaf51ca4d49ea99b337d598bf524a44466dd182532477d1c66dfea6"
+        url "https://github.com/xajik/tasksquad/releases/download/v0.3.33/tsq_Linux_x86_64.tar.gz"
+        sha256 "c24de9424c80924f1fdf35439df4bd1ccbaafe4353876c640650f11aa50ab225"
 
         def install
           bin.install "tsq"
@@ -39,8 +39,8 @@ class Tsq < Formula
     end
     on_arm do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/xajik/tasksquad/releases/download/v0.3.32/tsq_Linux_arm64.tar.gz"
-        sha256 "b17b5fdabfe846df6cb5c46610d6a3ee2ba024f60a8373c6ce73c3e3a8a82754"
+        url "https://github.com/xajik/tasksquad/releases/download/v0.3.33/tsq_Linux_arm64.tar.gz"
+        sha256 "f651237290d97a76bb064e7ae09f89634ab4d814cf39651743d1f60aa3ca87e3"
 
         def install
           bin.install "tsq"
